@@ -17,7 +17,7 @@ uv pip install -e . --torch-backend=auto
 NVIDIA (CUDA), AMD (ROCm, Linux only), or CPU if there's no supported GPU.
 
 If your only GPU is an Intel integrated one, use `--torch-backend=cpu` instead.
-The Intel build is several GB bigger, and the detector can't use it.
+The Intel build is several GB bigger and the detector can't use it so yeah Just dont do that.
 
 ## Run
 
@@ -30,6 +30,4 @@ Then open http://127.0.0.1:7860. The first run downloads the model (about 880 MB
 ## Notes
 
 - Don't use plain `uv run`, `uv sync` or `uv add` in this project. They would replace the
-  PyTorch build that `--torch-backend` picked. Always add `--no-sync` to `uv run`.
-- To add a package: type it into `dependencies` in `pyproject.toml`, then run the install
-  command again.
+  PyTorch build that `--torch-backend` picked and it will download some unnecessary stuff so yeah dont. also make sure to always add `--no-sync` to `uv run`.
