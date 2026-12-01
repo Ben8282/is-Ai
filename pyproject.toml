@@ -1,0 +1,20 @@
+[project]
+name = "is-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ben8282", email = "benchorev@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "gradio>=6.32,<7",
+    "sentence-transformers[image]>=6.3,<7",
+]
+
+[project.scripts]
+is-ai = "is_ai.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
